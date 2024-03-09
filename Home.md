@@ -10,9 +10,9 @@ To follow once project has developed.
 An incident in flight is a rare event but the consequences can be severe. SIV courses have taught us that incidents can be anticipated and avoided or at least more efficiently dealt with. This project has been created to explore what is usually missing for pilot learning or accident investigation; a complete visual record of paraglider wing, brake position and pilot actions during an incident. 
 
 ## Forms
-* Dedicated video device - Muninn FDR. 
-* Repurposed phone - Muninn Mobile.
-* Repuposed camera - Muninn 360. 
+* Dedicated video device - [[Muninn FDR]]. 
+* Repurposed phone - [[Muninn Mobile]].
+* Repuposed camera - [[Muninn 360]]. 
 
 ## Necessary Functions
 * Wide field of view to capture brake position & wing at all times.
