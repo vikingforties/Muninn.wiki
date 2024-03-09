@@ -2,7 +2,7 @@
 
 ## Hardware Recipe
 * Raspberry Pi Zero W v1.3, £15.
-* 32 GB microSD card. 
+* SanDisk Ultra 32 GB microSDHC card. £6
 * OV5647 5MP Raspberry Pi Camera Module - fish eye 160° FoV lens, £14. 
 * 3V/5V 18650 Twin Battery Shield, £5.
 * 2x 18650 batteries (LG or Samsung) 3500mAh. £13.50.
@@ -13,6 +13,22 @@
 * Raspbian GNU/Linux 11 (bullseye).
 * raspi-btop .deb package.
 
+## Missing Components
+* RTC & coin cell for timing. Would add bulk and build complication. Instruct to turn on at home and use NTP. 
+
 ## Observations
 Uptime whilst idle, 12 hours. 
 The 
+
+## To Do
+* Turn off Bluetooth. https://linuxconfig.org/how-to-check-bluetooth-status-on-raspberry-pi
+* Turn off wifi if cannot connect for 5 minutes. 
+* Analyse power use (http://raspi.tv/2017/how-much-power-does-pi-zero-w-use).
+* Video recording with restart. 
+* auto stop detection method.
+* Start recording button monitor script.
+* Create minimal install. 
+* Custom image creation. https://opensource.com/article/21/7/custom-raspberry-pi-image
+* Bring down the £53.50 cost - 
+
+
