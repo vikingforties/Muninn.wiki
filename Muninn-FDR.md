@@ -13,6 +13,11 @@
 * Raspbian GNU/Linux 11 (bullseye).
 * raspi-btop .deb package.
 
+## Mounting Position
+* Front of cockpit on a pod harness. 
+* Knee on an open harness. 
+* No helmet mounts, the lens can't see the hands and could catch a line. 
+
 ## Missing Components
 * RTC & coin cell for timing. Would add bulk and build complication. Instruct to turn on at home and use NTP. 
 
