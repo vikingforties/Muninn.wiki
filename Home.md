@@ -9,8 +9,12 @@ To follow once project has developed.
 ## Jusification
 
 ## Forms
-* Dedicated video device
-* 
+* Dedicated video device - Muninn FDR. 
+* Repurposed phone - Muninn Mobile.
+* Repuposed camera - Muninn 360. 
 
 ## Necessary Functions
+* Wide field of view to capture brake position & wing at all times.
+* Easy operation - one click power, one click record, one click stop. Auto stop as well. 
+* Easy retreival of footage. 
 
