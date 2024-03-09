@@ -28,6 +28,7 @@ The
 ## To Do
 * Turn off Bluetooth. https://linuxconfig.org/how-to-check-bluetooth-status-on-raspberry-pi
 * Turn off wifi if cannot connect for 5 minutes. 
+* Turn off HDMI if not booted with it. 
 * Analyse power use (http://raspi.tv/2017/how-much-power-does-pi-zero-w-use).
 * Video recording with restart. 
 * auto stop detection method.
