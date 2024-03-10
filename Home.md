@@ -19,3 +19,7 @@ An incident in flight is a rare event but the consequences can be severe. SIV co
 * Easy operation - one click power, one click record, one click stop. Auto stop as well. 
 * Easy retreival of footage. 
 
+## Other Uses
+If effort is going to be put in then we might as well put to secondary uses.
+* Dashcam - in original mode. 
+* Petcam / wildlife camera - webinterface would need a otion detect mode. 
