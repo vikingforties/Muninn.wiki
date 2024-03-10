@@ -12,6 +12,7 @@
 ## Software
 * Raspbian GNU/Linux 11 (bullseye).
 * raspi-btop .deb package.
+* `apt install gpac` for MP4Box conversion. 
 
 ## Mounting Position
 * Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. The bulky batter pack can be left in the cockpit leaving the slim camera and Pi exposed. Velcro plus line and clip to secure. 
