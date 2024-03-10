@@ -7,7 +7,7 @@ This is a device or method to record video of paraglider incidents and aid analy
 To follow once project has developed. 
 
 ## Jusification
-An incident in flight is a rare event but the consequences can be severe. SIV courses have taught us that incidents can be anticipated and avoided or at least more efficiently dealt with. This project has been created to explore what is usually missing for pilot learning or accident investigation; a complete visual record of paraglider wing, brake position and pilot actions during an incident. 
+An incident in flight is a rare event but the consequences can be severe. SIV courses have taught us that incidents can be anticipated and avoided or at least more efficiently dealt with. This project has been created to explore what is usually missing for pilot learning or accident investigation; a complete visual record of paraglider wing, brake position and pilot actions during an incident. An added use would be SIV and Acro instructors to use with pupils. 
 
 ## Forms
 * Dedicated video device - [[Muninn FDR]]. 
