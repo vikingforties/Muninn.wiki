@@ -14,11 +14,11 @@
 * raspi-btop .deb package.
 
 ## Mounting Position
-* Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. 
+* Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. The bulky batter pack can be left in the cockpit leaving the slim camera and Pi exposed. Velcro plus line and clip to secure. 
 * Knee on an open harness. Partially blocked view by any front reserve / cockpit. 
 * No helmet mounts, the lens can't see the hands and could catch a line.
 * Toe on a pod harness is the best view but with obvious danger. 
-* 
+* Rear fairing. Mostly a good view although impeded by the pilot's helmet. The lightweight camera & Pi unit can be split off from the heavier battery pack which can be wired to in the rear compartment. 
 
 ## Missing Components
 * RTC & coin cell for time & date. It would add bulk and build complication. Instruct to turn on RPi Zero at home and use NTP.
