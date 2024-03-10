@@ -25,6 +25,10 @@
 Uptime whilst idle, 12 hours. 
 The 
 
+## First setup 
+* Personalise
+* Register on WiFi.
+
 ## To Do
 * Turn off Bluetooth. https://linuxconfig.org/how-to-check-bluetooth-status-on-raspberry-pi
 * Turn off wifi if cannot connect for 5 minutes. 
