@@ -6,7 +6,7 @@
 * OV5647 5MP Raspberry Pi Camera Module - fish eye 160° FoV lens, £14. 
 * 3V/5V 18650 Twin Battery Shield, £5.
 * 2x 18650 batteries (LG or Samsung) 3500mAh. £13.50.
-* 3D printed case
+* 3D printed case, velcro, Neoprene alternative to 3D printing. 
 * switch(es), power wires, 
 
 ## Software
