@@ -35,6 +35,7 @@ The
 * Start recording button monitor script.
 * Create minimal install. 
 * Custom image creation. https://opensource.com/article/21/7/custom-raspberry-pi-image
-* Bring down the £53.50 cost - 
-
-
+* Bring down the £53.50 cost - Ali bulk order.
+* Orderly shutdown. Timed & double click. 
+* Webserver to download videos. Also manage functions.
+* Low voltage detect & shutdown.
