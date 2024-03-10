@@ -28,7 +28,7 @@
 
 ## Observations
 Uptime whilst idle, >13 hours. <br>
-720p square at 15fps is 10MB / minute, 600MB / hour, 2.4GB / long flight <br>
+720p square at 15fps is 10MB / minute, 600MB / hour, 2.4GB / long flight. ~3 threads & 2% to 3% CPU (less than raspi-btop).<br>
 
 ## First setup 
 * Personalise
