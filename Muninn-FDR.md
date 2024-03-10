@@ -22,7 +22,7 @@
 * RTC & coin cell for timing. Would add bulk and build complication. Instruct to turn on at home and use NTP. 
 
 ## Observations
-Uptime whilst idle, 12 hours. 
+Uptime whilst idle, >13 hours. 
 The 
 
 ## First setup 
