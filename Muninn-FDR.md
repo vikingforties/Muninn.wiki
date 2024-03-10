@@ -14,12 +14,16 @@
 * raspi-btop .deb package.
 
 ## Mounting Position
-* Front of cockpit on a pod harness. 
-* Knee on an open harness. 
-* No helmet mounts, the lens can't see the hands and could catch a line. 
+* Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. 
+* Knee on an open harness. Partially blocked view by any front reserve / cockpit. 
+* No helmet mounts, the lens can't see the hands and could catch a line.
+* Toe on a pod harness is the best view but with obvious danger. 
+* 
 
 ## Missing Components
-* RTC & coin cell for timing. Would add bulk and build complication. Instruct to turn on at home and use NTP. 
+* RTC & coin cell for time & date. It would add bulk and build complication. Instruct to turn on RPi Zero at home and use NTP.
+* Inertial Measurement Unit (MPU-6050 IMU is a 3-axis accelerometer and 3-axis gyroscope sensor). Again, this brings build complication and then benefit is questionable. Of what benefit would the data be? We collect some of what's needed from tracklogs, see below. 
+* GPS. High power draw would demand bigger batteries. Most pilots fly with one, ocasionally two tracklogs recording. 
 
 ## Observations
 Uptime whilst idle, >13 hours. 
