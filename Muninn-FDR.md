@@ -25,6 +25,7 @@
 * RTC & coin cell for time & date. It would add bulk and build complication. Instruct to turn on RPi Zero at home and use NTP.
 * Inertial Measurement Unit (MPU-6050 IMU is a 3-axis accelerometer and 3-axis gyroscope sensor). Again, this brings build complication and then benefit is questionable. Of what benefit would the data be? We collect some of what's needed from tracklogs, see below. 
 * GPS. High power draw would demand bigger batteries. Most pilots fly with one, ocasionally two tracklogs recording. 
+* Microphone. A nice to have to pickup noise from the wing, but if we can see it certainly not critical. 
 
 ## Observations
 Uptime whilst idle, >13 hours. <br>
