@@ -1,7 +1,15 @@
-Steps to recreate a useable OS for testing. 
+Steps to recreate a useable OS &configuration for testing. 
 1. Raspberry Pi Imager to flash micro SD card. 
     1. Select Raspberry Pi Zero Device.
     1. Choose OS - Raspberry Pi OS (other).
-    1. Legacy, 32-bit Lite
-1. 
-    1.
+    1. Legacy, 32-bit Lite 
+    1. Next & Edit Customisation Settings
+    1. Hostname: MuninnFDR, Usr & pwd: muninn, WiFi SSID/Credentials & locale as appropriate.
+    1. Save settings & Yes. Yes to Erase all data. 
+    1. Transfer to the Pi Zero W and boot. 
+1. Tricky connect bit for prep, it should show up as MuninnFDR.local on your home router. 
+    1. Connect with PuTTY or other ssh terminal application. 
+    1. `sudo apt update && sudo apt upgrade -y`
+    1. `sudo apt install tmux gpac -y` (pulls 118MB!). 
+    1. Test with `MP4Box -v`.
+    1. 
