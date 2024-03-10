@@ -22,8 +22,8 @@ Steps to recreate a useable OS &configuration for testing.
     `sudo mkdir -p /var/www/localhost`
 1. And set up.
     1. `sudo vim /etc/caddy/Caddyfile` and insert:
-    1. 
 ````{verbatim}:80 localhost:80 {
     root /var/www/localhost
     gzip
 }````
+    1. next
