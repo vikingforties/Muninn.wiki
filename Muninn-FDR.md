@@ -13,6 +13,13 @@
 * Raspbian GNU/Linux 11 (bullseye).
 * raspi-btop .deb package.
 * `apt install gpac` for MP4Box conversion. 
+* WebadminUI
+** Personalise hostname to deconflict several in one household.
+** Blank previous. 
+** Convert to viewable mp4. 
+** Download video.
+** List videos (preview?). 
+** Convert to motion useage for petcam etc. 
 
 ## Mounting Position
 * Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. The bulky batter pack can be left in the cockpit leaving the slim camera and Pi exposed. Velcro plus line and clip to secure. 
