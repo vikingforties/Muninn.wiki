@@ -10,6 +10,7 @@
 * switch(es), power wires, 
 
 ## Software
+[[MVP build]] of image utilities and directory structure.   
 * Raspberry Pi OS (Legacy) Lite - `lsb_release -a` :Raspbian GNU/Linux 11 (bullseye).
 * raspi-btop .deb package.
 * `apt install gpac` for MP4Box conversion. 
