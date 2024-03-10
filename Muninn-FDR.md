@@ -10,7 +10,7 @@
 * switch(es), power wires, 
 
 ## Software
-* Raspbian GNU/Linux 11 (bullseye).
+* Raspberry Pi OS (Legacy) Lite - `lsb_release -a` :Raspbian GNU/Linux 11 (bullseye).
 * raspi-btop .deb package.
 * `apt install gpac` for MP4Box conversion. 
 * `vcgencmd` for graceful shutdown on undervoltage, https://www.raspberrypi.com/documentation/computers/os.html#vcgencmd
