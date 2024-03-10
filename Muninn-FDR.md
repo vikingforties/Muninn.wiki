@@ -27,8 +27,8 @@
 * GPS. High power draw would demand bigger batteries. Most pilots fly with one, ocasionally two tracklogs recording. 
 
 ## Observations
-Uptime whilst idle, >13 hours. 
-The 
+Uptime whilst idle, >13 hours. <br>
+720p square at 15fps is 10MB / minute, 600MB / hour, 2.4GB / long flight <br>
 
 ## First setup 
 * Personalise
