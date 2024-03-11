@@ -19,4 +19,4 @@ Steps to recreate a useable OS &configuration for testing.
     1. `sudo chown muninn /var/www/html`
     1. `sudo apt install php libapache2-mod-php -y`
     1. Test by creating test.php containing `` and viewing. 
-1.  Enable glamor acceleration with `sudo raspi-config`, choose Advanced Options, Glamor and Yes. Quit raspi-config and let it reboot.
+1.  Enable glamor acceleration with `sudo raspi-config`, choose Advanced Options, Glamor and Yes. Now enable Legacy Camsera mode, Display & Enable Legacy Camera. Quit raspi-config and let it reboot.
