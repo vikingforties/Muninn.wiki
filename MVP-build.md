@@ -30,4 +30,12 @@ Steps to recreate a useable OS &configuration for testing.
 ````
 
 
-1. next
+    1. `sudo vim /var/www/localhost/index.html`
+````{verbatim}
+<h1>This is a test for MuninnFDR</h1>
+````
+
+
+    1. 
+
+
