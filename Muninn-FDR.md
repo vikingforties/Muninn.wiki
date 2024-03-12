@@ -23,10 +23,10 @@
     * List videos (preview?). 
     * Convert to motion usage for petcam etc. 
 
-_Consider adding ZeroTier. Away from your home WiFi, the Pi Zero W can be configured to default to your phone hotspot. It then can be connected to using a ZeroTier assigned static IP address._ 
+_Consider adding ZeroTier. Away from your home WiFi, the Pi Zero W can be configured to default to your phone hotspot. It then can be connected to using a ZeroTier assigned static IP address. If so, add your hotspot SSID & passphrase using `sudo raspi_config` System > Wireless LAN._ 
 
 ## Mounting Position
-* Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. The bulky batter pack can be left in the cockpit leaving the slim camera and Pi exposed. Velcro plus line and clip to secure. 
+* Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. The bulky batter pack can be left in the cockpit leaving the slim camera and Pi exposed. Velcro plus line and small karabiner to secure. Or use a food bag clip to secure onto the lip of your cockpit. 
 * Knee on an open harness. Partially blocked view by any front reserve / cockpit. 
 * No helmet mounts, the lens can't see the hands and could catch a line.
 * Toe on a pod harness is the best view but with obvious danger. 
