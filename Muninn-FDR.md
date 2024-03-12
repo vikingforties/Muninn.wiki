@@ -22,6 +22,7 @@
     * Download video.
     * List videos (preview?). 
     * Convert to motion usage for petcam etc. 
+* _Consider adding ZeroTier. Away from home WiFi the Pi Zero W can be configured to default to your phone hotspot. It then can be connected to using a ZeroTier assigned static IP address. _ 
 
 ## Mounting Position
 * Front of cockpit on a pod harness. Least potential for line snag. Can be placed once in flight too. The bulky batter pack can be left in the cockpit leaving the slim camera and Pi exposed. Velcro plus line and clip to secure. 
