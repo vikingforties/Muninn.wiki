@@ -1,4 +1,4 @@
-Steps to recreate a useable OS &configuration for testing. 
+Steps to recreate a useable OS &configuration for testing for [[Muninn FDR]]. 
 1. Raspberry Pi Imager to flash micro SD card. 
     1. Select Raspberry Pi Zero Device.
     1. Choose OS - Raspberry Pi OS (other).
