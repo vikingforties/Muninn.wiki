@@ -38,7 +38,9 @@ You'll get a default
 * Set a low bit rate - TBD
 * Set a low frame rate, 15fps is fine.
 * Disable flash for video. 
-* The zoom function is the vertical slider on the view screen. Open it out to x0.56 wide and start recording. Place the camera on your mount. 
+
+## In use
+* In Open Camera the zoom function is the vertical slider on the view screen. Open it out to x0.56 wide (or whatever your widest setting) and start recording. Place the camera on your mount. 
 
 ## To Do
 * iPhone options. 
