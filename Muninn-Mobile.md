@@ -7,7 +7,7 @@
 * Velcro for phone case and harness. 
 
 ## Software
-* 
+* Open Camera has the flexibility and range of settings needed.
 
 ## Mounting Position
 * Front of cockpit facing up. 
@@ -21,6 +21,8 @@ It's difficult to get a phone with a good field of view. Older phones do not hav
 
 Battery duration is going to be the next to think about. A 4000mAh battery in a modern phone will not last a long XC flight particularly if it gets cold at altitude. A backup USB charger will be necessary that will not cut off when disconnected. 
 
+You'll get a default 
+
 
 ## First setup 
 * Disable face detection, it saves processor power.
@@ -32,6 +34,7 @@ Battery duration is going to be the next to think about. A 4000mAh battery in a 
 * Set a low bit rate - TBD
 * Set a low frame rate, 15fps is fine.
 * Disable flash for video. 
+* The zoom function is the vertical slider on the view screen. Open it out to x0.56 wide and start recording. Place the camera on your mount. 
 
 ## To Do
 * 
