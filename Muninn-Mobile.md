@@ -21,7 +21,7 @@ It's difficult to get a phone with a good field of view. Older phones do not hav
 
 
 ## First setup 
-* 
+* Disable video stabilisation. This will narrow the field of view.
 
 ## To Do
 * 
