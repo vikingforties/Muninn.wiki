@@ -19,8 +19,11 @@
 ## Observations
 It's difficult to get a phone with a good field of view. Older phones do not have a dedicated wide angle camera so you're only likely to get a view of the wing. Bear in mind that some phone and case combinations will get hot shooting continuous video, especially in the sun. A white case will help with this. 
 
+Battery duration is going to be the next to think about. A 4000mAh battery in a modern phone will not last a long XC flight particularly if it gets cold at altitude. A backup USB charger will be necessary that will not cut off when disconnected. 
+
 
 ## First setup 
+* Disable face detection, it saves processor power.
 * Disable video stabilisation. This will narrow the field of view.
 * MPEG H264 is a good format to record in. 
 * Clear maximum video duration. 
