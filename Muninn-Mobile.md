@@ -8,7 +8,9 @@
 * Velcro for phone case and harness. 
 
 ## Software
-* Open Camera has the flexibility and range of settings needed.
+* Open Camera has the flexibility and range of settings needed. 
+https://play.google.com/store/apps/details?id=net.sourceforge.opencamera
+
 
 ## Mounting Position
 * Front of cockpit facing up. 
@@ -39,4 +41,4 @@ You'll get a default
 * The zoom function is the vertical slider on the view screen. Open it out to x0.56 wide and start recording. Place the camera on your mount. 
 
 ## To Do
-* 
+* iPhone options. 
