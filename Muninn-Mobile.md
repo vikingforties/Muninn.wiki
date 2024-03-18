@@ -34,7 +34,7 @@ You'll get a default
 * MPEG H264 is a good format to record in. 
 * Clear maximum video duration. 
 * Or to split files you may wish to set a max duration and then opt to restart automatically.
-* Lock screen when recording video. Your screen will be against your harness and may be triggered. 
+* Lock screen when recording video. Your screen will be against your harness and may be triggered. Blanking the screen at any point will stop video recording. 
 * Set a low bit rate - TBD
 * Set a low frame rate, 15fps is fine.
 * Disable flash for video. 
