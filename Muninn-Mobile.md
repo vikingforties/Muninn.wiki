@@ -3,6 +3,7 @@
 ## Hardware Recipe
 * Example phone, Pixel Pro 7 - 12MP ultrawide 125.8˚ FoV.
 * Or Galaxy S23 - 12 MP, 120˚ (ultrawide)
+* Find your phone camera spwcs at GSMArena https://m.gsmarena.com/samsung_galaxy_s23-12082.php
 * Phone case you can attach a lanyard to. 
 * Velcro for phone case and harness. 
 
@@ -12,6 +13,7 @@
 ## Mounting Position
 * Front of cockpit facing up. 
 * Top of pod in front of cockpit.
+* Velcro strap to knee. 
 
 ## Missing Components
 * 
